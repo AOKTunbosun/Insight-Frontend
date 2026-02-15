@@ -1,0 +1,33 @@
+
+
+/* Hero section */
+.hero {
+    background-image: url(/assets/bg-image.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 100vh;
+    text-align: center;
+}
+
+.hero h2 {
+    margin-top: 0;
+    padding-top: 25px;
+    color: var(--text-primary);
+    font-size: xx-large;
+}
+
+.hero button {
+    background-color: var(--accent-primary);
+    border: 2px solid var(--accent-secondary);
+    color: var(--text-primary);
+    font-size: larger;
+    padding: 8px 20px;
+    border-radius: 5px;
+    font: var(--font);
+}
+
+.hero button:hover {
+    background-color: var(--accent-secondary);
+}
+

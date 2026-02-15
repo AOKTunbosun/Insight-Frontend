@@ -1,0 +1,75 @@
+/* Navbar section */
+header {
+    background-color: var(--bg-secondary);
+    margin: 0;
+    width: 100%;
+    position: sticky;
+}
+
+.navbar-component {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    margin-left: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.logo img {
+    height: 40px;
+}
+
+
+.navbar-component h2 {
+    margin-left: 10px;
+}
+
+.navbar-component nav {
+    margin-right: 20px;
+}
+
+.nav button {
+    padding: 8px 16px;
+    font-size: medium;
+    font: var(--font);
+    border: 0;
+    border-radius: 5px;
+}
+
+.nav .login-btn {
+    background-color: var(--accent-primary);
+    color: var(--text-primary);
+}
+
+.nav .login-btn:hover {
+    background-color: var(--accent-secondary);
+}
+
+.nav .signup-btn {
+    background-color: var(--accent-primary);
+    color: var(--text-primary);
+}
+
+.nav .signup-btn:hover {
+    background-color: var(--accent-secondary);
+}
+
+/* Footer */
+footer {
+    background-color: var(--bg-secondary);
+    height: 50px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+footer p {
+    margin: 0;
+}

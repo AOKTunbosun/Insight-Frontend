@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="icon" href="../assets/logo.png">
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/signup.css">
+    <link rel="stylesheet" href="../css/navbar_footer.css">
+</head>
+<body>
+    <header>
+        <div class="navbar-component">
+            <div class="logo">
+                <img src="../assets/logo.png">
+                <h2>Insight</h2>
+            </div>
+            <nav class="nav">
+                <a><button class="login-btn">Log In</button></a>
+                <a href="signup.html"><button class="signup-btn">Sign Up</button></a>
+            </nav>
+        </div>
+    </header>
+    <div class="signup-form">
+        <form>
+            <h3>Signup</h3>
+            <div class="names-input">
+                <div id="first-name-div" class="inputs names">
+                    <label for="firstName">First Name:</label>
+                    <input type="text" id="firstName" name="firstName" placeholder="Enter your first name" required>
+                </div>
+                <div id="last-name-div" class="inputs names">
+                    <label for="lastName">Last Name:</label>
+                    <input type="text" id="lastName" name="lastName" placeholder="Enter your last name" required>
+                </div>
+            </div>
+            <div class="inputs nickname-input">
+                <label>Nickname:</label>
+                <input type="text" id="nickName" name="nickName" placeholder="Enter your nickname">
+            </div>
+            <div class="inputs email-input">
+                <label>Email:</label>
+                <input type="text" id="email" name="email" placeholder="Enter your email" required>
+            </div>
+            <div class="inputs phone-input">
+                <label>Phone number:</label>
+                <input type="number" id="phone" name="phone" placeholder="Enter your phone number" required>
+            </div>
+            <div class="inputs password-input">
+                <label>Password:</label>
+                <input type="password" name="password" id="password" placeholder="Create a password" required>
+            </div>
+            <div class="inputs confirm-password-input">
+                <label>Confirm password:</label>
+                <input type="password" name="confirmPassword" id="confirmPassword" placeholder="Confirm your password" required>
+            </div>
+
+            <div class="submit-button">
+                <button id="submit" type="submit">Sign up</button>
+            </div>
+
+        </form>
+    </div>
+
+    
+    <footer>
+        <div id="footer-div"><p>&copy; <span id="copy-year"></span> AOKTunbosun. All rights reserved. | Dev by AOKTunbosun💯</p></div>
+    </footer>
+
+
+</body>
+</html>

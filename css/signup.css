@@ -1,0 +1,37 @@
+.signup-form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.signup-form h3 {
+    text-align: center;
+}
+
+.signup-form form {
+    padding: 10px;
+    margin-top: 40px;
+    margin-bottom: 40px;
+    background-color: var(--bg-secondary);
+    border: 2px solid var(--bg-tertiary);
+    border-radius: 10px;
+}
+
+.inputs {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+.names-input {
+    display: flex;
+    justify-content: space-between;
+}
+
+.names input {
+    width: 80%;
+}
+
+.submit-button {
+    text-align: center;
+}
